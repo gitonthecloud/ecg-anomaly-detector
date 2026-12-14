@@ -61,7 +61,7 @@ curl -fL -o ecg.csv http://storage.googleapis.com/download.tensorflow.org/data/e
 jupyter notebook ecg_anomaly_detector.ipynb
 ```
 
-The notebook expects `ecg.csv` in the folder `data`. 
+The notebook expects `ecg.csv` in the same folder as the notebook. 
 
 **Main libraries:** TensorFlow/Keras, NumPy, Pandas, scikit-learn, Matplotlib, Seaborn.
 
