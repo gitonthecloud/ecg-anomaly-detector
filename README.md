@@ -2,7 +2,7 @@
 
 A machine learning model that detects anomalous ECG signals using an autoencoder, with results visualised in Matplotlib and Seaborn.
 
-> **Scope:** exploratory signal analysis on a public dataset. This is a learning project, not a clinical or real-time diagnostic tool.
+> **Scope:** exploratory signal analysis on a public dataset. This is a learning project, not a clinical or real-time diagnostic tool. It is based on this [tutorial](https://www.tensorflow.org/tutorials/generative/autoencoder?hl=en).
 
 ## Overview
 
