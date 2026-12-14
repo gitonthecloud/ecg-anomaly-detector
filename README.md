@@ -10,9 +10,11 @@ An autoencoder is trained only on *normal* ECG heartbeats, so it learns to recon
 
 ## Data
 
-- **Source:**
-  * original dataset: [ECG5000 dataset](https://www.timeseriesclassification.com/description.php?Dataset=ECG5000)
-  * simplified, labelled dataset: ![Simplified dataset](data/ecg.csv)
+This project uses the a simplified version of the [ECG5000 dataset](https://www.timeseriesclassification.com/description.php?Dataset=ECG5000).
+
+The dataset is not included in this repository. Please download it directly from the url specified below. All rights and licensing remain with the original publisher.
+
+- **Source:** ![Simplified dataset](http://storage.googleapis.com/download.tensorflow.org/data/ecg.csv)
 - **Size:** 4,997 ECG recordings, each with 140 time points
 - **Labels:** 1 = normal, 0 = abnormal
 - **Split:** 80% train / 20% test (1,000 test samples), `random_state=21`
@@ -55,6 +57,7 @@ cd [repo name]
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+curl -fL -o ecg.csv http://storage.googleapis.com/download.tensorflow.org/data/ecg.csv
 jupyter notebook ecg_anomaly_detector.ipynb
 ```
 
